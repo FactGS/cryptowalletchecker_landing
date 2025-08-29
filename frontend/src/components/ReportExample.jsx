@@ -34,7 +34,7 @@ const ReportExample = () => {
                 <CardTitle className="heading-2 flex items-center gap-4">
                   Анализ адреса Bitcoin
                   <Badge variant="outline" className="text-green-400 border-green-400">
-                    Проверенный
+                    Получен
                   </Badge>
                 </CardTitle>
               </CardHeader>
