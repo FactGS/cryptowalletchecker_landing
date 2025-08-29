@@ -10,8 +10,9 @@ const Footer = () => {
             {/* Brand */}
             <div className="space-y-6">
               <div className="text-2xl font-bold">
-                <span className="text-white">Blockchain</span>
-                <span style={{ color: 'var(--brand-primary)' }}>Data</span>
+                <span className="text-white">Crypto</span>
+                <span style={{ color: 'var(--brand-primary)' }}>Wallet</span>
+                <span className="text-white">Checker</span>
               </div>
               <p className="body-small text-gray-400">
                 Информационный сервис для анализа публичных данных блокчейн-кошельков. 
