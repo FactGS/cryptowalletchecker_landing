@@ -61,8 +61,8 @@ const ReportExample = () => {
                 </div>
 
                 <div className="border-t border-gray-700 pt-6">
-                  <h4 className="heading-3 mb-4 flex items-center gap-2">
-                    📊 ОБЗОР АКТИВНОСТИ (ACTIVITY OVERVIEW)
+                  <h4 className="heading-3 mb-4">
+                    ОБЗОР АКТИВНОСТИ (ACTIVITY OVERVIEW)
                   </h4>
                   
                   <div className="grid lg:grid-cols-2 gap-4 space-y-2">
