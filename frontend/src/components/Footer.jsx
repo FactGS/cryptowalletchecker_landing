@@ -82,7 +82,7 @@ const Footer = () => {
             </div>
             
             <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-500">
-              <p>© 2024 BlockchainData. Образовательный проект.</p>
+              <p>© 2024 CryptoWalletChecker. Образовательный проект.</p>
               <div className="flex gap-6">
                 <a href="#" className="hover:text-gray-300 transition-colors">Условия использования</a>
                 <a href="#" className="hover:text-gray-300 transition-colors">Политика конфиденциальности</a>
