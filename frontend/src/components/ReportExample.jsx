@@ -38,45 +38,90 @@ const ReportExample = () => {
                   </Badge>
                 </CardTitle>
               </CardHeader>
-              <CardContent className="space-y-8">
-                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-                  <div className="space-y-2">
-                    <label className="text-sm font-medium text-gray-400">Адрес кошелька</label>
-                    <p className="font-mono text-sm break-all bg-gray-800 p-3 rounded">
-                      {mockData.address}
-                    </p>
-                  </div>
-                  
-                  <div className="space-y-2">
-                    <label className="text-sm font-medium text-gray-400">Текущий баланс</label>
-                    <p className="body-medium">{mockData.balance}</p>
-                  </div>
-
-                  <div className="space-y-2">
-                    <label className="text-sm font-medium text-gray-400">Количество транзакций</label>
-                    <p className="body-medium">{mockData.transactions.toLocaleString()}</p>
-                  </div>
-
-                  <div className="space-y-2">
-                    <label className="text-sm font-medium text-gray-400">Первая активность</label>
-                    <p className="body-medium">{mockData.firstSeen}</p>
-                  </div>
-
-                  <div className="space-y-2">
-                    <label className="text-sm font-medium text-gray-400">Последняя активность</label>
-                    <p className="body-medium">{mockData.lastActivity}</p>
-                  </div>
-
-                  <div className="space-y-2">
-                    <label className="text-sm font-medium text-gray-400">Метки</label>
-                    <div className="flex flex-wrap gap-2">
-                      {mockData.tags.map((tag, index) => (
-                        <Badge key={index} variant="secondary" className="bg-blue-900/30 text-blue-300">
-                          {tag}
-                        </Badge>
-                      ))}
+              <CardContent className="space-y-6">
+                <div className="space-y-4">
+                  <div className="grid md:grid-cols-2 gap-4">
+                    <div className="space-y-2">
+                      <label className="text-sm font-medium text-gray-400">Адрес</label>
+                      <p className="font-mono text-sm bg-gray-800 p-3 rounded">
+                        {mockReport.address}
+                      </p>
+                    </div>
+                    
+                    <div className="space-y-2">
+                      <label className="text-sm font-medium text-gray-400">Тип</label>
+                      <p className="body-medium">{mockReport.type}</p>
                     </div>
                   </div>
+
+                  <div className="space-y-2">
+                    <label className="text-sm font-medium text-gray-400">▫️ Сети</label>
+                    <p className="body-medium">{mockReport.networks}</p>
+                  </div>
+                </div>
+
+                <div className="border-t border-gray-700 pt-6">
+                  <h4 className="heading-3 mb-4 flex items-center gap-2">
+                    📊 ОБЗОР АКТИВНОСТИ (ACTIVITY OVERVIEW)
+                  </h4>
+                  
+                  <div className="grid lg:grid-cols-2 gap-4 space-y-2">
+                    <div>
+                      <span className="text-gray-400">Возраст кошелька:</span>
+                      <p className="body-medium">{mockReport.walletAge}</p>
+                    </div>
+                    
+                    <div>
+                      <span className="text-gray-400">Текущий баланс:</span>
+                      <p className="body-medium">{mockReport.currentBalance}</p>
+                    </div>
+                    
+                    <div>
+                      <span className="text-gray-400">Суммарный объем транзакций:</span>
+                      <p className="body-medium">{mockReport.lifetimeVolume}</p>
+                    </div>
+                    
+                    <div>
+                      <span className="text-gray-400">Всего транзакций:</span>
+                      <p className="body-medium">{mockReport.txCount}</p>
+                    </div>
+                    
+                    <div>
+                      <span className="text-gray-400">Средняя сумма транзакции:</span>
+                      <p className="body-medium">{mockReport.avgTransaction}</p>
+                    </div>
+                    
+                    <div>
+                      <span className="text-gray-400">Активность:</span>
+                      <p className="body-medium">{mockReport.activity}</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="border-t border-gray-700 pt-6">
+                  <h4 className="heading-3 mb-4 flex items-center gap-2">
+                    🔍 РЕЗУЛЬТАТЫ ИССЛЕДОВАНИЙ (RESEARCH RESULTS)
+                  </h4>
+                  
+                  <div className="space-y-3 text-sm">
+                    <p><strong>Публичные базы данных (CryptoScamDB):</strong> Записей не найдено.</p>
+                    <p><strong>Публичные базы данных (Etherscan):</strong> Записей не найдено.</p>
+                    <p><strong>Внутренние базы данных:</strong> Записей не найдено.</p>
+                    <p><strong>Анализ кластеризации:</strong> Адрес относится к кластеру "Retail Holder".</p>
+                    <p><strong>Связь с биржами:</strong> 2 прямых перевода на Binance, Kraken за 30 дней.</p>
+                  </div>
+                </div>
+
+                <div className="border-t border-gray-700 pt-6">
+                  <h4 className="heading-3 mb-4 flex items-center gap-2">
+                    📝 ИНТЕРПРЕТАЦИЯ ДАННЫХ (DATA INTERPRETATION)  
+                  </h4>
+                  
+                  <p className="body-small text-gray-300 leading-relaxed">
+                    Адрес проявляет стандартную активность, характерную для розничного пользователя. 
+                    Отсутствие взаимодействия со смарт-контрактами и DeFi-протоколами значительно 
+                    снижает риски. Низкие показатели по метрикам санкций являются положительным сигналом.
+                  </p>
                 </div>
 
                 <div className="bg-amber-900/20 border border-amber-800 p-4 rounded">
