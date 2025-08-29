@@ -3,13 +3,16 @@ import { Card, CardContent, CardHeader, CardTitle } from "./ui/card";
 import { Badge } from "./ui/badge";
 
 const ReportExample = () => {
-  const mockData = {
-    address: "1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa",
-    balance: "0.00000000 BTC",
-    transactions: 1432,
-    firstSeen: "2009-01-03",
-    lastActivity: "2024-01-15",
-    tags: ["Genesis Block", "Historical"]
+  const mockReport = {
+    address: "0x742d35Cc…f44e",
+    networks: "Мультичейн-анализ (Ethereum, Bitcoin, TON, BSC, Solana)",
+    type: "EOA (Externally Owned Account — обычный кошелек)",
+    walletAge: "более 3 месяцев назад (≈98 дней)",
+    currentBalance: "Эквивалент ~0.01 ETH (активен в нескольких сетях)",
+    lifetimeVolume: "~$42,500 USD",
+    txCount: "124 (80 входящих / 44 исходящих)",
+    avgTransaction: "≈$342 USD",
+    activity: "Пики активности совпадают с рабочими днями (UTC+3)"
   };
 
   return (
