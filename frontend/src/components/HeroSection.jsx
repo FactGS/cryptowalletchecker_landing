@@ -12,10 +12,10 @@ const HeroSection = () => {
             <div className="space-y-8 z-10 relative">
               <div className="space-y-6">
                 <h1 className="display-huge">
-                  Анализ данных 
+                  Анализ 
                   <br />
                   <span style={{ color: 'var(--brand-primary)' }}>
-                    блокчейн-кошельков
+                    криптокошельков
                   </span>
                 </h1>
                 <p className="body-large max-w-2xl">
