@@ -9,8 +9,9 @@ const Header = () => {
     <header className="dark-header">
       <div className="flex items-center">
         <div className="dark-logo text-2xl font-bold">
-          <span className="text-white">Blockchain</span>
-          <span style={{ color: 'var(--brand-primary)' }}>Data</span>
+          <span className="text-white">Crypto</span>
+          <span style={{ color: 'var(--brand-primary)' }}>Wallet</span>
+          <span className="text-white">Checker</span>
         </div>
       </div>
       
