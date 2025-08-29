@@ -113,8 +113,8 @@ const ReportExample = () => {
                 </div>
 
                 <div className="border-t border-gray-700 pt-6">
-                  <h4 className="heading-3 mb-4 flex items-center gap-2">
-                    📝 ИНТЕРПРЕТАЦИЯ ДАННЫХ (DATA INTERPRETATION)  
+                  <h4 className="heading-3 mb-4">
+                    ИНТЕРПРЕТАЦИЯ ДАННЫХ (DATA INTERPRETATION)  
                   </h4>
                   
                   <p className="body-small text-gray-300 leading-relaxed">
