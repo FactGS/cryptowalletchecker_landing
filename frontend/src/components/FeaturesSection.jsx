@@ -35,23 +35,29 @@ const FeaturesSection = () => {
             </p>
           </div>
 
-          <div className="dark-grid max-w-6xl mx-auto">
+          <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
             {features.map((feature, index) => {
               const IconComponent = feature.icon;
               return (
-                <Card key={index} className="bg-gray-900/50 border-gray-800 hover:bg-gray-900/70 transition-all duration-300 group">
-                  <CardContent className="p-8 text-center space-y-6">
+                <Card 
+                  key={index} 
+                  className="border-gray-700 hover:border-gray-600 transition-all duration-300 group overflow-hidden relative"
+                  style={{
+                    background: `linear-gradient(135deg, var(--brand-gradient-start), var(--brand-gradient-end))`
+                  }}
+                >
+                  <CardContent className="p-6 text-center space-y-4 relative z-10">
                     <div 
-                      className="w-16 h-16 mx-auto rounded-lg flex items-center justify-center transition-all duration-300 group-hover:scale-110"
-                      style={{ backgroundColor: 'rgba(0, 255, 209, 0.1)' }}
+                      className="w-14 h-14 mx-auto rounded-lg flex items-center justify-center transition-all duration-300 group-hover:scale-110"
+                      style={{ backgroundColor: 'rgba(0, 255, 209, 0.15)' }}
                     >
                       <IconComponent 
-                        size={32} 
+                        size={28} 
                         style={{ color: 'var(--brand-primary)' }}
                       />
                     </div>
-                    <h3 className="heading-2">{feature.title}</h3>
-                    <p className="body-medium text-gray-300">{feature.description}</p>
+                    <h3 className="heading-3 text-white">{feature.title}</h3>
+                    <p className="body-small text-gray-300">{feature.description}</p>
                   </CardContent>
                 </Card>
               );
