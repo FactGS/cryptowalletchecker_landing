@@ -1,4 +1,4 @@
-import React, { Suspense } from "react";
+import React from "react";
 import { Button } from "./ui/button";
 // import SplineBackground from "./SplineBackground";
 
