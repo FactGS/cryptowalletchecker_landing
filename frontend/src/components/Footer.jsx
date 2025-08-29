@@ -1,5 +1,5 @@
 import React from "react";
-import { Mail, MessageCircle, Globe } from "lucide-react";
+import { MessageCircle, Globe } from "lucide-react";
 
 const Footer = () => {
   return (
