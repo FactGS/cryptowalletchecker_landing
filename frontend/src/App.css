@@ -26,7 +26,7 @@
 
 /* Layout System */
 .dark-container {
-  background: var(--bg-primary);
+  background: linear-gradient(180deg, var(--bg-primary) 0%, var(--brand-gradient-end) 100%);
   position: relative;
   min-height: 100vh;
 }
