@@ -51,19 +51,17 @@ const HeroSection = () => {
               </div>
             </div>
 
-            {/* Right side - Spline 3D */}
+            {/* Right side - Placeholder for future 3D */}
             <div className="relative lg:block hidden">
               <div className="w-full h-[600px] relative overflow-visible">
-                <Suspense fallback={
-                  <div className="w-full h-full bg-gradient-to-br from-gray-900 to-black rounded-lg flex items-center justify-center">
-                    <div className="text-center">
-                      <div className="animate-spin rounded-full h-16 w-16 border-b-2 mx-auto mb-4" style={{ borderColor: 'var(--brand-primary)' }}></div>
-                      <p className="text-gray-400">Загрузка 3D модели...</p>
+                <div className="w-full h-full bg-gradient-to-br from-gray-900 to-black rounded-lg flex items-center justify-center border border-gray-800">
+                  <div className="text-center">
+                    <div className="w-20 h-20 mx-auto mb-4 rounded-full border-2 flex items-center justify-center" style={{ borderColor: 'var(--brand-primary)' }}>
+                      <div className="w-8 h-8 rounded-full" style={{ backgroundColor: 'var(--brand-primary)' }}></div>
                     </div>
+                    <p className="text-gray-400">3D Blockchain Visualization</p>
                   </div>
-                }>
-                  <SplineBackground />
-                </Suspense>
+                </div>
               </div>
             </div>
           </div>
