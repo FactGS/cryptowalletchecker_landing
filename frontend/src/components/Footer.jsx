@@ -52,15 +52,6 @@ const Footer = () => {
                   </a>
                 </div>
                 <div className="flex items-center gap-3 text-gray-400">
-                  <Mail size={18} />
-                  <a 
-                    href="mailto:info@blockchaindata.info" 
-                    className="hover:text-white transition-colors"
-                  >
-                    info@blockchaindata.info
-                  </a>
-                </div>
-                <div className="flex items-center gap-3 text-gray-400">
                   <Globe size={18} />
                   <span>Доступно 24/7</span>
                 </div>
