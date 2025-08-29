@@ -99,11 +99,11 @@ const ReportExample = () => {
                 </div>
 
                 <div className="border-t border-gray-700 pt-6">
-                  <h4 className="heading-3 mb-4 flex items-center gap-2">
-                    🔍 РЕЗУЛЬТАТЫ ИССЛЕДОВАНИЙ (RESEARCH RESULTS)
+                  <h4 className="heading-3 mb-4">
+                    РЕЗУЛЬТАТЫ ИССЛЕДОВАНИЙ (RESEARCH RESULTS)
                   </h4>
                   
-                  <div className="space-y-3 text-sm">
+                  <div className="space-y-3 text-sm text-white">
                     <p><strong>Публичные базы данных (CryptoScamDB):</strong> Записей не найдено.</p>
                     <p><strong>Публичные базы данных (Etherscan):</strong> Записей не найдено.</p>
                     <p><strong>Внутренние базы данных:</strong> Записей не найдено.</p>
