@@ -1,6 +1,6 @@
 import React, { Suspense } from "react";
 import { Button } from "./ui/button";
-import SplineBackground from "./SplineBackground";
+// import SplineBackground from "./SplineBackground";
 
 const HeroSection = () => {
   return (
